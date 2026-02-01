@@ -1,7 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { Phone, Mountain } from "lucide-react";
 // @ts-ignore
-import logo from "../assets/logo.png"
+import logo from "../assets/logo.png";
 
 export function Header() {
   const location = useLocation();
@@ -14,24 +14,15 @@ export function Header() {
     <header className="bg-white border-b border-gray-200 sticky top-0 z-50 shadow-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          {/* Logo */}
-          {/* <Link to="/" className="flex items-center gap-2 group">
-            <div className="bg-[var(--saffron)] p-2 rounded-lg group-hover:scale-105 transition-transform">
-              <Mountain className="size-7 text-white" />
+          <div className="flex items-center gap-3">
+            <img src={logo} alt="ScenicSafaris Logo" className="h-12" />
+            <div className="flex flex-col justify-between h-12">
+              <div className="text-xl font-semibold text-[var(--deep-blue)]">
+                Scenic Safaris
+              </div>
+              <div className="text-xs text-gray-600">Every journey is more than just travel</div>
             </div>
-            <div>
-              <div className="text-xl font-semibold text-[var(--deep-blue)]">ScenicSafaris</div>
-              <div className="text-xs text-gray-600">Sacred Journeys</div>
-            </div>
-          </Link> */}
-          <img src={logo} alt="ScenicSafaris Logo" className="h-12" />
-          {/* <div>
-            <div className="text-xl font-semibold text-[var(--deep-blue)]">
-              ScenicSafaris
-            </div>
-            <div className="text-xs text-gray-600">Sacred Journeys</div>
-          </div> */}
-
+          </div>
           {/* Navigation */}
           <nav className="hidden md:flex items-center gap-8">
             <Link
@@ -81,7 +72,7 @@ export function Header() {
             <Phone className="size-5" />
             <div>
               <div className="text-xs text-gray-600">Call us</div>
-              <div className="font-semibold">+91 98765 43210</div>
+              <div className="font-semibold">+91 95449 68931</div>
             </div>
           </div>
 

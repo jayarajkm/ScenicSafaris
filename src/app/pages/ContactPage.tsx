@@ -50,7 +50,7 @@ export function ContactPage() {
                     <div>
                       <h3 className="text-sm text-gray-600 mb-1">Phone</h3>
                       <a href="tel:+919876543210" className="text-[var(--deep-blue)] hover:text-[var(--saffron)] transition-colors">
-                        +91 98765 43210
+                        +91 95449 68931
                       </a>
                     </div>
                   </div>
@@ -61,8 +61,8 @@ export function ContactPage() {
                     </div>
                     <div>
                       <h3 className="text-sm text-gray-600 mb-1">Email</h3>
-                      <a href="mailto:info@scenicsafaris.com" className="text-[var(--deep-blue)] hover:text-[var(--saffron)] transition-colors">
-                        info@scenicsafaris.com
+                      <a href="mailto:travel.scenicsafaris@gmail.com" className="text-[var(--deep-blue)] hover:text-[var(--saffron)] transition-colors">
+                        travel.scenicsafaris@gmail.com
                       </a>
                     </div>
                   </div>
@@ -178,7 +178,7 @@ export function ContactPage() {
                         onChange={handleChange}
                         required
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--saffron)] focus:border-transparent"
-                        placeholder="+91 98765 43210"
+                        placeholder="+91 95449 68931"
                       />
                     </div>
                   </div>

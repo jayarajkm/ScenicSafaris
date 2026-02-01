@@ -39,7 +39,7 @@ export function AboutPage() {
         </div>
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
-          <h1 className="text-5xl md:text-6xl mb-4">About ScenicSafaris</h1>
+          <h1 className="text-5xl md:text-6xl mb-4">About Scenic Safaris</h1>
           <p className="text-xl text-gray-200">Creating journeys that inspire, enlighten, and transform</p>
         </div>
       </section>
@@ -52,7 +52,7 @@ export function AboutPage() {
               <h2 className="text-4xl mb-6 text-[var(--deep-blue)]">Our Story</h2>
               <div className="space-y-4 text-gray-700 leading-relaxed">
                 <p>
-                  ScenicSafaris was born from a deep appreciation for India's incredible diversity – its sacred 
+                  Scenic Safaris was born from a deep appreciation for India's incredible diversity – its sacred 
                   temples, rich cultural heritage, and breathtaking natural beauty. We understand that travel is 
                   more than just visiting places; it's about experiencing the essence of a destination and 
                   connecting with something greater.

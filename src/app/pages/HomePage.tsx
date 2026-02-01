@@ -95,7 +95,7 @@ export function HomePage() {
       <section className="py-16 bg-[var(--beige)]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-4xl mb-6 text-[var(--deep-blue)]">Welcome to ScenicSafaris</h2>
+            <h2 className="text-4xl mb-6 text-[var(--deep-blue)]">Welcome to Scenic Safaris</h2>
             <p className="text-lg text-gray-700 leading-relaxed">
               We specialize in creating meaningful travel experiences that connect you with India's rich spiritual heritage, 
               diverse cultures, and breathtaking natural landscapes. Whether you seek enlightenment at sacred sites, 
@@ -157,7 +157,7 @@ export function HomePage() {
       <section className="py-20 bg-[var(--beige)]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-4xl mb-4 text-[var(--deep-blue)]">Why Choose ScenicSafaris</h2>
+            <h2 className="text-4xl mb-4 text-[var(--deep-blue)]">Why Choose Scenic Safaris</h2>
             <p className="text-lg text-gray-600">We go beyond ordinary travel to create extraordinary experiences</p>
           </div>
           
